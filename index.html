@@ -1,17 +1,24 @@
 <!DOCTYPE html>
-<html lang="ar">
+<html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Edrak Trading Bot</title>
+    <title>منصة إدراك للتداول</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
 </head>
-<body class="bg-slate-950 text-white min-h-screen">
+<body class="bg-slate-950 text-white min-h-screen font-sans">
     <div id="root"></div>
 
-    <script type="module">
-        import { TradingDashboard } from './Dashboard.jsx';
-        // تشغيل الواجهة التفاعلية لمنصة إدراك
+    <script type="text/babel" data-type="module">
+        import TradingDashboard from './Dashboard.jsx';
+        
+        const container = document.getElementById('root');
+        const root = ReactDOM.createRoot(container);
+        root.render(<TradingDashboard />);
     </script>
 </body>
 </html>
